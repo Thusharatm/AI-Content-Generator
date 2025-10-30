@@ -1,0 +1,5 @@
+{
+  "name": "Cross-Platform Content Generator",
+  "description": "An AI-powered social media content generator. Users input an idea and desired tone, and the app generates drafted posts for LinkedIn, Twitter/X, and Instagram, complete with unique, platform-optimized images.",
+  "requestFramePermissions": []
+}
